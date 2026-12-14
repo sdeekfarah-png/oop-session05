@@ -1,0 +1,15 @@
+C:\Users\Farah\Desktop\Oop2\oopAssiment2Demo\oopAssiment2Demo\bin\Debug\net10.0\oopAssiment2Demo.exe
+C:\Users\Farah\Desktop\Oop2\oopAssiment2Demo\oopAssiment2Demo\bin\Debug\net10.0\oopAssiment2Demo.deps.json
+C:\Users\Farah\Desktop\Oop2\oopAssiment2Demo\oopAssiment2Demo\bin\Debug\net10.0\oopAssiment2Demo.runtimeconfig.json
+C:\Users\Farah\Desktop\Oop2\oopAssiment2Demo\oopAssiment2Demo\bin\Debug\net10.0\oopAssiment2Demo.dll
+C:\Users\Farah\Desktop\Oop2\oopAssiment2Demo\oopAssiment2Demo\bin\Debug\net10.0\oopAssiment2Demo.pdb
+C:\Users\Farah\Desktop\Oop2\oopAssiment2Demo\oopAssiment2Demo\obj\Debug\net10.0\oopAssiment2Demo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Farah\Desktop\Oop2\oopAssiment2Demo\oopAssiment2Demo\obj\Debug\net10.0\oopAssiment2Demo.AssemblyInfoInputs.cache
+C:\Users\Farah\Desktop\Oop2\oopAssiment2Demo\oopAssiment2Demo\obj\Debug\net10.0\oopAssiment2Demo.AssemblyInfo.cs
+C:\Users\Farah\Desktop\Oop2\oopAssiment2Demo\oopAssiment2Demo\obj\Debug\net10.0\oopAssiment2Demo.csproj.CoreCompileInputs.cache
+C:\Users\Farah\Desktop\Oop2\oopAssiment2Demo\oopAssiment2Demo\obj\Debug\net10.0\oopAssiment2Demo.dll
+C:\Users\Farah\Desktop\Oop2\oopAssiment2Demo\oopAssiment2Demo\obj\Debug\net10.0\refint\oopAssiment2Demo.dll
+C:\Users\Farah\Desktop\Oop2\oopAssiment2Demo\oopAssiment2Demo\obj\Debug\net10.0\oopAssiment2Demo.pdb
+C:\Users\Farah\Desktop\Oop2\oopAssiment2Demo\oopAssiment2Demo\obj\Debug\net10.0\oopAssiment2Demo.genruntimeconfig.cache
+C:\Users\Farah\Desktop\Oop2\oopAssiment2Demo\oopAssiment2Demo\obj\Debug\net10.0\ref\oopAssiment2Demo.dll
+C:\Users\Farah\Desktop\Oop2\oopAssiment2Demo\oopAssiment2Demo\obj\Debug\net10.0\oopAssim.2EC3B6CB.Up2Date
