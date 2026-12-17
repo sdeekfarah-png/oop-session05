@@ -53,5 +53,43 @@ namespace oopAssiment2Demo
             return EstimatedCost * 0.08m;
         }
 
+        #region Copy
+        public override Shipment CopyShipment()
+        {
+            Shipment copy = new ExpressShipment(
+                TrackingCode,
+                Weight,
+                Description,
+                DeliveryFee,
+                Destination ,
+                ExtraFee
+            );
+
+            return copy;
+        }
+        #endregion
+
+        #region DeepCopy
+        public override Shipment DeepCopy()
+        {
+            DeliveryAddress newAddress = new DeliveryAddress(
+                Destination.Street,
+                Destination.City,
+                Destination.BuildingNumber
+            );
+
+            Shipment copy = new ExpressShipment(
+                TrackingCode,
+                Weight,
+                Description,
+                DeliveryFee,
+                newAddress,
+                ExtraFee
+            );
+
+            return copy;
+        }
+        #endregion
+
     }
 }

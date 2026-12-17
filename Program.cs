@@ -66,11 +66,11 @@ namespace oopAssiment2Demo
             #endregion
 
 
-            //1 copying 
-            /*  DeliveryAddress desti = new DeliveryAddress(
-                 "Tahrir Street", "Cairo", 10);
+            ///1 copying 
+            /*  DeliveryAddress address = new DeliveryAddress(
+                   "Tahrir Street", "Cairo", 10);
               Shipment shipment1 = new StandardShipment(
-                         "SH001", 10m, "Standard Package", 50m, desti);
+                         "SH001", 10m, "Standard Package", 50m, address);
 
 
               Shipment shipment2 = shipment1;
@@ -88,16 +88,14 @@ namespace oopAssiment2Demo
 
 
               //2 shallow copy
-              DeliveryAddress address = new DeliveryAddress("Nasr City", "Cairo", 10);
-
-              Shipment shipment01 = new StandardShipment(
-                  "SH001", 10m, "Package", 50m, address
-              );
-
-              Shipment shipment02 = shipment1.ShallowCopy();
 
 
-              shipment02.Destination.City = "Giza";
+
+
+              Shipment shipment04 = shipment1.ShallowCopy();
+
+
+              shipment04.address.City = "Giza";
 
               Console.WriteLine("Original Address: " + shipment1.Destination.City);
               Console.WriteLine("Copied Address: " + shipment2.Destination.City);
@@ -105,52 +103,56 @@ namespace oopAssiment2Demo
               Console.WriteLine(ReferenceEquals(shipment1, shipment2));
               Console.WriteLine(ReferenceEquals(shipment1.Destination, shipment2.Destination));
 
+
+
+
               //3 Deep copy
 
               Shipment original = new StandardShipment(
-                    "SH001", 10m, "Package", 50m,
-                 new DeliveryAddress("Nasr Street", "Cairo", 10)
-                       );
+                      "SH001", 10m, "Package", 50m,
+                   new DeliveryAddress("Nasr Street", "Cairo", 10)
+                         );
 
-              Shipment copied = original.DeepCopy();
+                Shipment copied = original.DeepCopy();
 
-              Console.WriteLine("Before change:");
-              Console.WriteLine(original.Destination.City);
-              Console.WriteLine(copied.Destination.City);
+                Console.WriteLine("Before change:");
+                Console.WriteLine(original.Destination.City);
+                Console.WriteLine(copied.Destination.City);
 
-              copied.Destination.City = "Giza";
+                copied.address.City = "Giza";
 
-              Console.WriteLine("After changing copied address:");
-              Console.WriteLine(original.Destination.City);
-              Console.WriteLine(copied.Destination.City);
+                Console.WriteLine("After changing copied address:");
+                Console.WriteLine(original.Destination.City);
+                Console.WriteLine(copied.Destination.City);
 
-              Console.WriteLine(ReferenceEquals(
-                  original.Destination,
-                  copied.Destination
-              ));
+                Console.WriteLine(ReferenceEquals(
+                    original.Destination,
+                    copied.Destination
+                ));
 
-              //testing of static field 
-              Console.WriteLine(Shipment.TotalShipmentsCreated);
+                //testing of static field 
+                Console.WriteLine(Shipment.TotalShipmentsCreated);
 
-              //static method calling 
-              Console.WriteLine("Total Shipments Created : " + Shipment.GetTotalShipmentsCreated());
+                //static method calling 
+                Console.WriteLine("Total Shipments Created : " + Shipment.GetTotalShipmentsCreated());
 
-              // static class methods calling
-              DeliveryUtilities.PrintSeparator();
-              DeliveryUtilities.PrintSystemTitle();
-              DeliveryUtilities.PrintSeparator();
+                // static class methods calling
+                DeliveryUtilities.PrintSeparator();
+                DeliveryUtilities.PrintSystemTitle();
+                DeliveryUtilities.PrintSeparator();
 
-              //8 extention method
+                //8 extention method
 
-              Console.WriteLine(shipment1.GetSummary());
+                Console.WriteLine(shipment1.GetSummary());
 
-              Console.WriteLine(shipment1.IsDelivered());
+                Console.WriteLine(shipment1.IsDelivered());
 
-              //partial method call
-              shipment1.UpdateTrackingStatus("Out For Delivery");*/
+                //partial method call
+                shipment1.UpdateTrackingStatus("Out For Delivery");*/
 
 
             ////////////////////////////////////////////////////////////////////
+            
             Console.WriteLine("==========================================");
             Console.WriteLine("Smart Delivery Management System");
             Console.WriteLine("==========================================");

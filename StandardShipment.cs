@@ -51,7 +51,7 @@ namespace oopAssiment2Demo
         }
         #endregion
 
-        #region DeeoCopy
+        #region DeepCopy
         public override Shipment DeepCopy()
         {
             DeliveryAddress newAddress = new DeliveryAddress(
